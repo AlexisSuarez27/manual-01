@@ -4,7 +4,8 @@ Proyecto de ejemplo para el taller de Git.
 
 ## Instalación
 
-Ejecute el comando para instalar.
+Ejecute el siguiente comando para instalar las dependencias:
+npm install
 
 ## Uso
 
