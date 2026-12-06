@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+vendor/
+
+# Temporales
+*.tmp
+*.log
+temp/
+
+# Secretos
+.env
+.env.local
+*.secret
+
+# Sistema
+.DS_Store

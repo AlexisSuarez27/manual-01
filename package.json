@@ -1,0 +1,11 @@
+{
+  "name": "manual-01",
+  "version": "1.0.0",
+  "description": "Proyecto de ejemplo para el taller de Git",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
